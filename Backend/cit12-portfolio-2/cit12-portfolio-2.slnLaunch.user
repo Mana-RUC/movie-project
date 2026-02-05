@@ -1,0 +1,47 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "program\\program.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "application\\application.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "domain\\domain.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "service-patterns\\service-patterns.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "api\\api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "infrastructure\\infrastructure.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "test-domain\\test-domain.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "test-infrastructure\\test-infrastructure.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "test-application\\test-application.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "test-api\\test-api.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
